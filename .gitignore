@@ -1,0 +1,5 @@
+*.sqlite3
+*.sqlite
+blog/__pycache__/
+proj/__pycache__/
+blog/migrations/__pycache__/
